@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guess Who? Christmas Edition · Brar Mortgages</title>
+<link rel="icon" href="assets/brand/brar-mortgages-logo.png">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div id="stage">
+  <div id="bg"></div>
+  <svg id="lights" viewBox="0 0 1920 120" preserveAspectRatio="none"></svg>
+  <canvas id="snow" width="1920" height="1080"></canvas>
+  <div id="scene"></div>
+  <canvas id="confetti" width="1920" height="1080"></canvas>
+
+  <div id="brar-badge"><img src="assets/brand/brar-mortgages-logo.png" alt="Brar Mortgages"></div>
+  <div id="morus-badge"><span>Created by</span><img src="assets/brand/morus-ai-logo.webp" alt="Morus AI"></div>
+  <div id="round-pill"></div>
+
+  <div id="timer" class="hidden">
+    <svg viewBox="0 0 240 240"><circle class="track" cx="120" cy="120" r="104"/><circle class="ring" cx="120" cy="120" r="104"/></svg>
+    <div class="num">15</div>
+  </div>
+
+  <div id="hint-card" class="hidden"></div>
+
+  <div id="curtain" class="open"><div class="c-left"></div><div class="c-right"></div><div class="c-valance"></div></div>
+
+  <div id="toast"></div>
+
+  <div id="hintbar">
+    <span><b>SPACE / →</b> Next</span><span><b>←</b> Back</span><span><b>T</b> Timer</span><span><b>P</b> Play clip</span>
+    <span><b>H</b> Hint</span><span><b>1–9</b> Jump</span><span><b>M</b> Mute</span><span><b>↑↓</b> Volume</span>
+    <span><b>F</b> Fullscreen</span><span><b>Home</b> Menu</span><span><b>K</b> Keys</span>
+  </div>
+
+  <div id="unlock">
+    <div class="unlock-card">
+      <img class="unlock-logo" src="assets/brand/brar-mortgages-logo.png" alt="Brar Mortgages">
+      <div class="unlock-title gold">Guess Who?</div>
+      <div class="unlock-sub">Christmas Edition</div>
+      <div class="loadbar"><div class="loadfill"></div></div>
+      <div class="loadtext">Loading…</div>
+      <div class="unlock-press">Press any key to begin</div>
+      <div class="unlock-note">(turns on sound · press F for fullscreen)</div>
+    </div>
+  </div>
+</div>
+
+<script src="assets/js/config.js"></script>
+<script src="assets/js/sound.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
