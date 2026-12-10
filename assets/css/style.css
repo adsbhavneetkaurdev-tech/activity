@@ -403,3 +403,6 @@ body.on-title #brar-badge, body.on-end #brar-badge, body.on-unlock #brar-badge {
 .ig-bubble.pic-only { padding: 18px; min-width: 0; border-radius: 30px; }
 .ig-bubble.pic-only .ig-avatar, .ig-bubble.pic-only .ig-user, .ig-bubble.pic-only .ig-meta { display: none; }
 .ig-bubble.pic-only .ig-img { width: 1150px; max-width: none; max-height: 640px; object-fit: contain; margin: 0; }
+
+/* video round: no notch, so the reel caption is not covered */
+.vid-phone::before { display: none; }

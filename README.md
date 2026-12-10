@@ -63,25 +63,25 @@ Everything lives in `assets/rounds/`.
 | Round | Type | Files | Answer |
 |---|---|---|---|
 | 1 | Guess the Reel (comment) | `round-01-screenshot.png` (blurred post) · `round-01-comment.png` (reference only) · `round-01-answer-reel.png` (shown on reveal) · `round-01-answer-1.png`, `round-01-answer-2.png` | Twinkle Mann & Gurpreet Kaur |
-| 2 | Guess the Voice | **`round-02-voice.m4a` (to upload)** · `round-02-answer-1.png` | Tabraz Sadruddin |
+| 2 | Guess the Voice | `round-02-voice.m4a` · `round-02-answer-1.png` | Tabraz Sadruddin |
 | 3 | Guess the Reel (picture comment) | `round-03-screenshot.png` · `round-03-comment.png` (the picture shown big) · `round-03-answer-reel.png` · `round-03-answer-1.png` | Rav Gill |
 | 4 | Guess Who? (A–F) | `round-04-face-a.png` … `round-04-face-f.png` · `round-04-answer-1.png` (Badal photo on reveal) | Sukhvir Singh (F) |
-| 5 | Guess the Reel (video) | **`round-05-video.mp4` (to upload)** · `round-05-video-poster.png` (still shown until the video exists) · `round-05-answer-1.png` | lovleenluxeliving |
+| 5 | Guess the Reel (video) | `round-05-video.mp4` · `round-05-video-poster.png` (backup still, shown only if the video file is missing) · `round-05-answer-1.png` | lovleenluxeliving |
 | 6 | Guess the Reel (comment) | `round-06-screenshot.png` · `round-06-answer-reel.png` · `round-06-answer-1.png` | Sahil (Goodwill Inspections) |
 | 7 | Guess the Reel (comment) | `round-07-screenshot.png` · `round-07-answer-1.png` | Love Estates |
-| 8 | Guess the Voice | **`round-08-voice.m4a` (to upload)** · `round-08-answer-1.png` | Lovepreet Singh |
+| 8 | Guess the Voice | `round-08-voice.m4a` · `round-08-answer-1.png` | Lovepreet Singh |
 | 9 | Mystery Teammate (finale) | `round-09-poster.png` (Guess Who poster with the hints) · `round-09-answer-1.png` (Face Reveal poster) | Jassi Chahal |
 
 Brand logos are in `assets/brand/`: `brar-mortgages-logo.png` and `morus-ai-logo.webp`.
 
-### Adding the voice clips and the video (still to do)
-Drop the files into `assets/rounds/` with exactly these names:
+### Voice clips and video (included)
+All three clips are in place. Slide 3's audio is round 2 and slide 15's audio is round 8; both were raised to a normal, consistent loudness. To swap one later, overwrite the file with exactly the same name:
 
 - `round-02-voice.m4a` (Tabraz)
 - `round-08-voice.m4a` (Lovepreet)
 - `round-05-video.mp4` (lovleenluxeliving reel)
 
-No code change is needed. Until a file is there, its round shows a polite "coming soon" note and nothing breaks. The start screen also says how many clips are still missing.
+No code change is needed. If a file is ever missing, its round shows a polite "coming soon" note instead of breaking. The phone frame in the video round resizes to fit the video's shape automatically.
 Use `.m4a`/`.mp3` audio and `.mp4` (H.264) video for Chrome. If your file is an `.mp3`, either rename the path in the config or convert it.
 
 ---

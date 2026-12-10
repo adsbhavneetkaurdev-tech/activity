@@ -463,13 +463,20 @@
   function fmt(n) { return Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ","); }
   function renderVideo(r) {
     var phone = el("div", "phone vid-phone");
-    phone.style.width = "527px"; phone.style.height = "912px"; phone.style.left = "300px"; phone.style.top = "84px";
+    var missing = mediaMissing(r.video);
+    // size the phone screen to the video's real shape so nothing gets cropped
+    var vw = 9, vh = 16;
+    if (!missing && media[r.video].el.videoWidth) { vw = media[r.video].el.videoWidth; vh = media[r.video].el.videoHeight; }
+    var sh = 880, sw = sh * vw / vh;
+    if (sw > 600) { sw = 600; sh = sw * vh / vw; }
+    var pw = Math.round(sw + 32), ph = Math.round(sh + 32);
+    phone.style.width = pw + "px"; phone.style.height = ph + "px";
+    phone.style.left = Math.round(570 - pw / 2) + "px"; phone.style.top = Math.round(540 - ph / 2) + "px";
     var screen = el("div", "screen");
     phone.appendChild(screen);
-    var missing = mediaMissing(r.video);
     if (!missing) {
       var v = media[r.video].el;
-      if (r.poster) v.poster = r.poster;
+      v.removeAttribute("poster");
       screen.appendChild(v);
     } else {
       screen.innerHTML = (r.poster ? '<img src="' + r.poster + '" alt="">' : "") +
