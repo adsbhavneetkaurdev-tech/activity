@@ -72,7 +72,7 @@ window.GAME_CONFIG = {
       title: "Guess the Reel!",
       prompt: "Whose reel was this?",
       screenshot: "assets/rounds/round-03-screenshot.png",
-      zoom: { x: 0.5, y: 0.745 },
+      zoom: { x: 0.48, y: 0.765 },
       commentImage: "assets/rounds/round-03-comment.png",
       answers: [
         { name: "Rav Gill", photo: "assets/rounds/round-03-answer-1.png" }
